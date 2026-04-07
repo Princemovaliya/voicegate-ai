@@ -1,0 +1,136 @@
+.lc-wrap {
+  background: #111827;
+  border: 1px solid #1e2d45;
+  border-radius: 10px;
+  padding: 16px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.lc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.lc-title {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #fbbf24;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lc-icon { font-size: 12px; }
+
+.lc-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lc-session {
+  font-size: 9px;
+  color: #334155;
+}
+
+.lc-score {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 20px;
+  border: 1px solid currentColor;
+}
+
+.lc-score--hot  { color: #10b981; border-color: #10b981; background: #001a0d; }
+.lc-score--warm { color: #fbbf24; border-color: #fbbf24; background: #1a1200; }
+.lc-score--cold { color: #475569; border-color: #1e2d45; background: transparent; }
+
+.lc-progress-bar {
+  height: 2px;
+  background: #1e2d45;
+  border-radius: 1px;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+.lc-progress-fill {
+  height: 100%;
+  background: #00e5ff;
+  border-radius: 1px;
+  transition: width 0.5s ease;
+}
+
+.lc-progress-label {
+  font-size: 9px;
+  color: #334155;
+  margin-bottom: 12px;
+}
+
+.lc-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.lc-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 0;
+  border-bottom: 1px solid #0f1929;
+  transition: background 0.3s;
+}
+
+.lc-field:last-child { border-bottom: none; }
+
+.lc-field--filled {
+  animation: fieldPop 0.4s ease;
+}
+
+@keyframes fieldPop {
+  0%   { background: rgba(0,229,255,0.08); }
+  100% { background: transparent; }
+}
+
+.lc-key {
+  color: #475569;
+  font-size: 11px;
+  min-width: 120px;
+  flex-shrink: 0;
+}
+
+.lc-val {
+  font-size: 11px;
+  flex: 1;
+  transition: color 0.3s;
+}
+
+.lc-val--empty  { color: #1e2d45; }
+.lc-val--filled { color: #10b981; }
+
+.lc-check {
+  font-size: 10px;
+  color: #10b981;
+  flex-shrink: 0;
+}
+
+.lc-qualified {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background: #001a0d;
+  border: 1px solid #10b981;
+  border-radius: 6px;
+  font-size: 11px;
+  color: #10b981;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  animation: slideIn 0.4s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
